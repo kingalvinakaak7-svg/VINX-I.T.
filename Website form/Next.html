@@ -1,0 +1,100 @@
+
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> VINX I.T.</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1> VINX I.T.!</h1>
+    <div id="question-box">
+  </div>
+  <style>
+    input {
+      border: none;
+      border-bottom: 1px solid black;
+      width: 80%;
+      margin-bottom: 10px;
+    }
+    .correct { color: green; }
+    .wrong { color: red; }
+    .Next{
+            float: right;
+        }
+        button{
+            border-radius:100px ;
+        }
+         @media (max-width: 768px){};
+  </style>
+</head>
+<body>
+  <h2>Quiz</h2>
+  <ol id="quiz-list">
+    <li>
+      1. Define the term <strong>computer system</strong> 
+      <input type="text" data-question="0" placeholder="Answer here">
+      <p class="feedback"></p>
+    </li>
+    <li>
+      2. What is the <strong>difference between</strong> a Memory card and a FlashDisk
+      <input type="text" data-question="1" placeholder="Answer here">
+      <p class="feedback"></p>
+    </li>
+    <li>
+      3. List four uses <strong>of a computer</strong> in a school setting.
+      <input type="text" data-question="2" placeholder="Answer here">
+      <p class="feedback"></p>
+    </li>
+       <li> 
+        4.Differentiate Data.
+        <input type="text" data-question="3" placeholder="Answer here">
+        <p class="feedback"></p>
+       </li>
+       <li>
+        5.what is information according to I.T.
+        <input type="text" data-question="4" placeholder="Anser here">
+        <p class="feedback"></p>
+       </li>
+    <!-- Add remaining questions similarly -->
+  </ol>
+  <button onclick="checkAnswers()">Submit Answers</button>
+
+  <script>
+    const correctAnswers = [
+      
+     ' A computer system is a complete setup that works together to process data and produce results.', 
+      "for transferring files between computers.", //Q2
+      "teaching, research, administration, exams", // Q3
+       "Data Raw facts that have not been processed ",//Q4
+        "Information Processed data that is meaningful",//Q5
+    ];
+
+    function checkAnswers() {
+      const inputs = document.querySelectorAll('input[data-question]');
+      inputs.forEach(input => {
+        const questionIndex = parseInt(input.getAttribute('data-question'));
+        const userAnswer = input.value.trim().toLowerCase();
+        const correct = correctAnswers[questionIndex].toLowerCase();
+
+        const feedback = input.nextElementSibling; 
+
+        if (userAnswer.includes(correct)) {
+          feedback.textContent = "✔ Correct!";
+          feedback.className = "feedback correct";
+        } else {
+          feedback.textContent = "❌ Wrong. Try again.";
+          feedback.className = "feedback wrong";
+        }
+      });
+    }
+
+  
+  </script>
+  <a href="Next1.html"><button class="Next"><ol>
+    Next
+</ol></button></a>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <style type="text/css" media="screen"></style>
+    <script src="index.js"></script>
+    <style>
+        .nav{
+            list-style-type: hidden;
+            text-decoration: none;
+            justify-content: center;
+            padding:5px;
+            margin:5px;
+            text-align: center;
+        }
+        ul{
+             justify-content: center;
+            padding:5px;
+            margin:5px;
+            text-align: center;
+            display: flex;
+            padding:10px;
+           
+        }
+        i{
+        padding: 10px;
+        font-size: 20px;
+        text-decoration: none;
+        font-weight: bold;
+        font-style: normal;
+       
+
+        }
+        p{
+          font-size: 20px;  
+        }
+        img{
+            box-shadow: 5px 0px 0px rgb(201, 46, 221),10px 6px 0px rgb(67, 150, 245);
+            height: 300px;
+            width:300px;
+            margin: right;
+            animation: blink 5s ease-in;
+        }
+         @keyframes blink {
+         0% { opacity: 1; }
+         50% { opacity: 0; }
+          100% { opacity: 1; }
+}
+        
+        h2{
+            text-align: center;
+            text-decoration: solid;
+            font-family: 'Courier New', Courier, monospace;
+            
+        }
+        @keyframes myColorChanges{
+            15%{background-color: blue;}
+             20%{background-color: rgb(255, 0, 0);}
+              25%{background-color: rgb(255, 0, 204);}
+               30%{background-color: rgb(183, 0, 255);}
+                35%{background-color: rgb(0, 255, 8);}
+                 40%{background-color: rgb(242, 255, 0);}
+                  45%{background-color: rgb(255, 170, 0);}
+                   50%{background-color: rgb(0, 255, 255);}
+                    55%{background-color: rgb(0, 0, 0);}
+                     60%{background-color: rgb(255, 255, 255);}
+                      65%{background-color: rgb(55, 0, 255);}
+            
+        }
+        .box1{
+            justify-items: center;
+            justify-content: center;
+            text-align: center;
+            justify-self: center;
+               background-color: rgb(255, 255, 255);
+               animation: myColorChanges;
+               animation-play-state: running;
+               animation-duration: 15s;
+               animation-iteration-count: infinite;
+               border-radius:100px ;
+
+            
+        }
+        b{
+            display: block;
+            float: left;
+        
+            
+        }
+        li{
+            margin: 60px;
+        }
+        #text{
+           margin: 0;
+          
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            float: right;
+            margin: 5px;
+            padding: 5px;
+        }
+        div{
+            margin: 5px;
+            font-size: 20px;
+        }
+        button:hover{
+            color:yellow;
+            
+        }
+        button:active{
+            color: rgb(34, 255, 0);
+        }
+        button{
+            animation: myColorChanges;
+               animation-play-state: running;
+               animation-duration: 15s;
+               animation-iteration-count: infinite;
+               border-radius:100px ;
+            
+        }
+        
+        #feedback{
+             font-weight: bold;
+        }
+        .correct { color: green; }
+        .wrong { color: red; }
+       
+
+       
+       
+        button{
+            float:left;
+            cursor: pointer;
+        }
+        input{
+           border: none;
+           border-bottom: 1px solid black;
+           width: 80%;
+           margin-bottom: 10px;
+        }
+        .correct { color: green; }
+        .wrong { color: red; }
+        .Next{
+            float: right;
+        }
+        a{
+            text-decoration: none;
+        }
+        a:hover{
+            color:blue;
+        }
+        
+   @media (max-width: 768px){};
+    
+        
+   </style>
+  
+
+<head>
+<body>
+  <title>VINX I.T.</title>
+    <div class="navbar">
+    <ul>
+       <a href="Motive.html" ><i>
+            Motive
+        </i></a>
+        <a href="Information center.html" ><i>
+            information center
+        </i></a>
+         <a href="Help.html" ><i>
+            Help
+        </i></a>
+    </ul>
+    </div>
+    
+    <h1>VINX I.T Questions</h1>
+    <p>welcomme to the official form of VINX I.T Questioning form. the motive of this form  is to show the young generation how I.T is moving so fast in the world and they should get a possible chance to notice that so if you want to learn more or get more information please take a chance and put your Brain to work by answering this test below.their will be 4 rounds an if you manage to answer the questions correctly. by the end of the questions you will get your results in the end!  </p>
+    <div class="box1">
+       <img src="images/image 2.png">
+    </div> 
+   <h2>Creator King Alvin </h2>
+   <p style="font-size:30px;">Test your self by answer this following questions and good luck
+    You've got this! Every question you face on the VINX I.T. assessment is just another step toward showing how capable and prepared you truly are. Don’t second-guess yourself—trust your knowledge, stay focused, and keep pushing forward. The effort you’ve put in will speak for itself. Keep your head high and your mindset sharp—success is already within your reach!
+     </p>
+      <b>
+       
+<li>1. Define the term <strong>computer hardware</strong></p>
+<input type="text" data-question="0" placeholder="Answer here">
+<p class="feedback"></p>
+<p>2.What is the <strong>difference between</strong>RAM and ROM</p>
+<input type="text"  data-question="1" placeholder="Answer here"> 
+<p class="feedback"></p> 
+</b>
+</li>
+<br><br><br><br>
+<li>3.Give one advantages of using computers in banking.</p>
+    <input type="text"  data-question="2" placeholder="Answer here">
+   <p class="feedback"></p>
+</b>
+<li>4.What is an operating system? </p>
+    <input type="text" data-question="3" placeholder="Answer here">
+    <p class="feedback"></p>
+</b>
+<li>5.State any one precautions one should take when using a flash disk.</p>
+    <input type="text" data-question="4" placeholder="Answer here">
+    <p class="feedback"></p>
+</b>
+<li>6.Explain the term computer virus .</p>
+    <input type="text" data-question="5" placeholder="Answer here">
+    <p class="feedback"></p>
+</b> 
+<li>7.What is the function of the Control Unit in a computer?</p>
+    <input type="text" data-question="6" placeholder="Answer here">
+    <p class="feedback"></p>
+</b>
+<li>8.Mention any one types of computer software</p>
+    <input type="text" data-question="7" placeholder="Answer here">
+    <p class="feedback"></p>
+</li>
+<button onclick="checkAnswers()">Submit Answers</button>
+
+<script>
+    const correctAnswers =[
+    "Computer hardware is the physical parts of a computer system that you can touch and see.",//Q0
+    "RAM is temporary memory that stores data while the computer is running while ROM is permanent memory that stores data even when the computer is of",//Q2
+    "Faster processing of transactions",//Q3
+    "An operating system is software that manages computer hardware and software resources and allows users to interact with the computer.",//Q4
+    "Avoid removing the flash disk while data is being transferred.",//Q5
+    "A computer virus is a malicious program that can copy itself and damage or disrupt computer operations.",//Q6
+    "The Control Unit (CU) directs and coordinates all activities of the computer by controlling how data and instructions move within the system.",//Q7
+    "Application software",//Q8
+    ];
+   s
+      function checkAnswers() {
+      const inputs = document.querySelectorAll('input[data-question]');
+      inputs.forEach(input => {
+        const questionIndex = parseInt(input.getAttribute('data-question'));
+        const userAnswer = input.value.trim().toLowerCase();
+        const correct = correctAnswers[questionIndex].toLowerCase();
+
+        const feedback = input.nextElementSibling; // <p class="feedback">
+
+        if (userAnswer.includes(correct)) {
+          feedback.textContent = "✔ Correct!";
+          feedback.className = "feedback correct";
+        } else {
+          feedback.textContent = "❌ Wrong. Try again.";
+          feedback.className = "feedback wrong";
+        }
+      });
+    }
+  </script>
+
+
+</script>
+
+</div>
+</style>
+<a href="Next.html"><button class="Next"><ol>
+    Next
+</ol></button></a>
+</body>
+</html>

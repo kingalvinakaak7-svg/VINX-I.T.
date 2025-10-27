@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VINX I.T.</title>
+    <style type="text/css" media="screen"></style>
+    <style>
+        img{
+            height:500px ;
+             width:680px ;
+          
+        }
+        input{
+            border: none;
+            border-bottom: 1px solid black;
+            width: 10%;
+            margin-bottom: 5px;
+        }
+         .correct { color: green; }
+         .wrong { color: red; }
+         button{
+            border-radius:100px ;
+         }
+         @media (max-width: 768px){};
+    </style>
+</head>
+<body>
+    <h1>For this third round please read the following images below and answer the questions that follow.</h1>
+    <center><img src="image 7.jpg"></center>
+    <h2>Write down the Device you see above?</h2>
+    <ol id="quiz-list">
+        <li>
+          1.
+          <input type="text" data-question="0" placeholder="Answer here">
+          <p class="feedback"></p>
+        </li>
+         <li>
+          2.
+           <input type="text" data-question="1" placeholder="Answer here">
+           <p class="feedback"></p>
+         </li>
+          <li>
+           3.
+           <input type="text" data-question="2" placeholder="Answer here">
+            <p class="feedback"></p>
+          </li>
+           <li>
+             4.
+             <input type="text" data-question="3" placeholder="Answer here">
+              <p class="feedback"></p>
+           </li>
+            <li>
+              5.
+              <input type="text" data-question="4" placeholder="Answer here">
+               <p class="feedback"></p>
+            </li>
+             <li>
+               6.
+                <input type="text" data-question="5" placeholder="Answer here">
+                <p class="feedback"></p>
+             </li>
+              <li>
+               7. 
+               <input type="text" data-question="6" placeholder="Answer here">
+                <p class="feedback"></p>
+              </li>
+    </ol>
+    <button onclick="checkAnswers()">Submit Answers</button>
+
+     <script>
+        const correctAnswers = [
+            'monitor', // Q0
+            "central Processing Unit", //Q1
+            "keyboard", //Q2
+            "mouse", // Q3
+            "printer", // Q4
+            "speaker", // Q5
+            "wireless Fidelity", //Q6
+        ];
+
+    function checkAnswers() {
+      const inputs = document.querySelectorAll('input[data-question]');
+      inputs.forEach(input => {
+        const questionIndex = parseInt(input.getAttribute('data-question'));
+        const userAnswer = input.value.trim().toLowerCase();
+        const correct = correctAnswers[questionIndex].toLowerCase();
+
+        const feedback = input.nextElementSibling; // <p class="feedback">
+
+        if (userAnswer.includes(correct)) {
+          feedback.textContent = "✔ Correct!";
+          feedback.className = "feedback correct";
+        } else {
+          feedback.textContent = "❌ Wrong. Try again.";
+          feedback.className = "feedback wrong";
+        }
+      });
+    }
+    </script>
+     <a href="Next2.html"><button class="Next"><ol>
+    Next
+</ol></button></a>
+</body>
+</html>
